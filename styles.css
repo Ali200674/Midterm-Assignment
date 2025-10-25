@@ -1,0 +1,121 @@
+/*
+
+CSS rules you may need:
+- font-family 
+    - Arial, sans-serif
+- line-height 
+- color 
+- margin 
+- padding 
+- background-color 
+- border-radius 
+- border-left 
+- border-bottom 
+- margin-top 
+- padding-left 
+- padding-bottom 
+- width 
+- height
+- margin-bottom 
+- font-size 
+
+Pseudo classes you may need:
+- :hover X
+- :first-letter X
+- :nth-child X
+
+*/
+
+/* Write your CSS code here */
+*{
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: rgba(192, 233, 233, 0.658);
+}
+main{
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    border-radius: 5px; 
+}
+
+header{
+    background-color: rgb(33, 144, 189);
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 24px;
+}
+header h1{
+    padding: 15px;
+}
+
+
+
+section{
+    background-color: rgba(241, 241, 241, 0.486);
+    border-radius: 5px;
+    margin-bottom: 25px;
+    padding:15px;
+}
+section h2{
+   border-left: 2px solid rgba(27, 140, 168, 0.911);
+   border-bottom: 2px solid rgba(27, 140, 168, 0.911);
+   padding-left:7px;
+   padding-bottom: 8px;
+   font-size: 20px;
+   line-height: 28px;
+   margin-top: 10px;
+   font-weight: 600px;
+   color: rgba(51, 51, 51, 0.877)
+}
+section p::first-letter{
+    font-size: 30px;
+    color: rgb(27, 140, 168);
+    font-weight: bold;
+}
+section img{
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+section p{
+    font-size: 14px;
+}
+
+
+
+table th{
+    background-color: rgb(33, 144, 189);
+    color: white;
+    padding: 10px;
+}
+table td, table tr{
+    padding: 10px;
+}
+table tr:nth-child(odd){
+    background-color: white;
+    border-top: 2px solid rgba(134, 131, 131, 0.24);
+    border-bottom: 2px solid rgba(134, 131, 131, 0.24);
+}
+
+table tr:nth-child(even){
+    background-color: rgba(124, 121, 121, 0.075);
+}
+
+table{
+    margin-bottom: 20px;
+}
+table tr:nth-last-child(1){
+    border-bottom: 2px solid rgba(134, 131, 131, 0.24);
+ 
+}
+table tr:hover{
+    background-color: rgba(199, 243, 247, 0.671);
+}
+
+footer p{
+    color: gray;
+}
+
+
+
+
